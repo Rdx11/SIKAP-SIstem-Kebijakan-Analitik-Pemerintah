@@ -1,4 +1,4 @@
-# SIKAP - SISTEM Kebijakan ANalitik Pemerintah
+# SIKAP - SISTEM Kebijakan Analitik Pemerintah
 
 Prototype dashboard untuk Pemerintah Kabupaten Sumbawa yang membaca dokumen hukum (PDF/DOCX), melakukan pencarian semantik, menjawab isu kebijakan, mengklasifikasikan dampak, serta menghasilkan laporan yang dapat diunduh. Seluruh alur berjalan lokal dan memanfaatkan Agno Agent untuk reasoning generatif.
 
